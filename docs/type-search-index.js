@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"cmpt213.assignment.loanitemstracker","l":"LoanItem"},{"p":"cmpt213.assignment.loanitemstracker","l":"Main"},{"p":"cmpt213.assignment.loanitemstracker","l":"Manager"},{"p":"cmpt213.assignment.loanitemstracker","l":"TextMenu"}];updateSearchResults();
